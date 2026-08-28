@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About This Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="header">
+<h1>About This Project</h1>
+<p class="subtitle">
+Password Strength Analyzer & Hash Visualizer
+</p>
+</header>
+
+<section class="card">
+
+<h2>Project Objective</h2>
+
+<p>
+This project helps users understand how passwords
+are securely stored in modern applications using
+bcrypt hashing.
+</p>
+
+<hr>
+
+<h2>Features</h2>
+
+<ul>
+<li>Password Strength Analysis</li>
+<li>Generate Secure Password</li>
+<li>Copy Password</li>
+<li>Save Password Hash into MySQL</li>
+<li>Learn How Passwords Are Stored</li>
+<li>Copy Stored Hash</li>
+</ul>
+
+<hr>
+
+<h2>Technologies Used</h2>
+
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Node.js</li>
+<li>Express.js</li>
+<li>MySQL</li>
+<li>bcrypt</li>
+</ul>
+
+<hr>
+
+<h2>Educational Purpose</h2>
+
+<p>
+
+Modern websites such as Facebook,
+Instagram,
+Google,
+GitHub
+and many other websites
+do not store the original password.
+
+Instead,
+they store only the encrypted bcrypt hash
+inside the database.
+
+</p>
+
+<br>
+
+<button
+class="btn btn-secondary"
+id="backHome">
+
+← Back to Password Analyzer
+
+</button>
+
+</section>
+
+</div>
+
+<script>
+
+document
+.getElementById("backHome")
+.addEventListener("click",()=>{
+
+window.location.href="index.html";
+
+});
+
+</script>
+
+</body>
+</html>

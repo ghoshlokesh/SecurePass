@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Passwords Are Stored</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="header">
+        <h1>🔐 How Passwords Are Stored</h1>
+        <p class="subtitle">
+            Learn how your password is converted into a secure bcrypt hash
+            before being stored in the database.
+        </p>
+    </header>
+
+    <section class="card">
+
+        <label>Enter Password</label>
+
+        <input
+            type="password"
+            id="verifyPassword"
+            placeholder="Enter your password">
+
+        <br><br>
+
+        <button class="btn btn-primary" id="showHashBtn">
+            Show Stored Hash
+        </button>
+        <button class="btn btn-secondary" id="copyHashBtn">
+            📋 Copy Hash
+        </button>
+        <button class="btn btn-secondary" id="backBtn">
+            ← Back to Password Analyzer
+        </button>
+
+        <br><br>
+
+        <div id="result"></div>
+
+    </section>
+
+</div>
+
+<script src="hash.js"></script>
+
+</body>
+</html>
